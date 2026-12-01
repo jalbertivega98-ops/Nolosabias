@@ -171,6 +171,7 @@ export function buildDog(B, opts = {}) {
     c = mix3(c, B.furLight, sm(.0, -.9, y) * sm(-.2, .4, z) * .8);          // pecho/papada claros
     c = mix3(c, B.furLight, sm(.6, 1.4, z) * sm(.2, -.5, y) * .35);           // hocico
     c = mix3(c, B.furDark, sm(.35, .75, y) * sm(.2, 0, ax) * .25);             // raya de la frente
+    if (B.grey) { c = mix3(c, [.9, .88, .84], sm(.35, 1.0, z) * sm(.55, -.25, y) * B.grey); c = mix3(c, [.82, .79, .74], sm(.25, .55, ax) * sm(.35, .05, y) * sm(.3, .8, z) * B.grey * .7); }
     if (B.wolf) { c = mix3(c, B.furDark, sm(.2, .7, y) * .6); c = mix3(c, B.furLight, sm(-.1, -.55, y) * sm(.5, 1.1, z)); c = mix3(c, B.furLight, sm(.3, .6, ax) * sm(.05, -.2, y) * .8); }
     c = mix3(c, [.08, .05, .04], sm(-.5, -.6, y) * sm(.9, 1.2, z) * 0);
     return c; });

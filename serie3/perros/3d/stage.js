@@ -32,7 +32,7 @@ export const key = new THREE.DirectionalLight(0xffe0c0, 2.2); key.position.set(3
 
 const QP = new URLSearchParams(location.search);
 export const SH = +(QP.get('sh') || 7);
-export const dog = buildBody(GOLDEN, { shells: SH, env: ENV }); scene.add(dog.root);
+export const dog = buildBody(window.DOG_GREY ? { ...GOLDEN, grey: window.DOG_GREY } : GOLDEN, { shells: SH, env: ENV }); scene.add(dog.root);
 export function furLight(D, k, rim) { D.fur.uKey.value.copy(k).normalize(); if (rim) D.fur.uRimC.value.copy(rim); }
 furLight(dog, V3(.5, .8, .6));
 let _other = null;
