@@ -1,0 +1,8 @@
+hook|Tu perro no ve en blanco y negro. Pero esa pelota roja que le tiras… casi no la ve.
+cones|Tú tienes tres tipos de células para el color. Él solo tiene dos: ve azules y amarillos, pero el rojo y el verde se le confunden en un marrón grisáceo.
+ball|Así que una pelota roja sobre el césped es casi invisible para él. No es torpe: la encuentra con el olfato.
+blue|Si quieres que la vea, cómprala azul o amarilla.
+night|A cambio, de noche te gana: tiene una capa detrás de la retina que rebota la luz, como un espejo. Por eso le brillan los ojos en las fotos.
+motion|Y detecta el movimiento mucho mejor que tú. Pero de lejos ve borroso: lo que tú distingues a veintidós metros, él lo necesita a unos seis.
+you|¿De qué color es el juguete favorito de tu perro? Cuéntanoslo.
+brand|¿No lo sabías? El mundo tiene más historias.

@@ -1,0 +1,9 @@
+hook|Multiplicar la edad de tu perro por siete está mal. Con un año, ya es como un adulto de treinta.
+seven|La regla del siete sale de dividir lo que vive una persona entre lo que vive un perro. Pero los perros no envejecen al mismo ritmo toda la vida.
+study|En 2020, en la Universidad de California en San Diego, midieron las marcas que la edad va dejando en el ADN de ciento cuatro labradores.
+fast|Y vieron que el primer año es una carrera: un cachorro de un año ya equivale a un adulto de unos treinta. Con dos, a unos cuarenta y dos.
+slow|Después frena: con siete años es como alguien de sesenta y dos. Y con doce, de setenta.
+size|Además, el tamaño importa: un perro grande envejece más deprisa que uno pequeño. Un gran danés a los siete ya es mayor; un chihuahua a esa edad está en plena forma.
+tip|Por eso, a partir de los siete, conviene llevarle al veterinario una vez al año.
+you|¿Cuántos años tiene tu perro? ¿Y en años humanos? Cuéntanoslo.
+brand|¿No lo sabías? El mundo tiene más historias.
