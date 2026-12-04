@@ -1,0 +1,102 @@
+1
+00:00:00,000 --> 00:00:00,597
+En escalada,
+
+2
+00:00:00,617 --> 00:00:03,317
+caer dos metros puede ser más
+bestia que caer diez.
+
+3
+00:00:03,650 --> 00:00:05,247
+Lo que importa no es cuánto
+caes,
+
+4
+00:00:05,267 --> 00:00:07,213
+sino cuánta cuerda tienes para
+frenarte.
+
+5
+00:00:07,233 --> 00:00:09,272
+Los escaladores lo llaman factor
+de caída:
+
+6
+00:00:09,292 --> 00:00:12,442
+la altura de la caída dividida
+entre la cuerda que hay soltada.
+
+7
+00:00:12,833 --> 00:00:14,480
+La cuerda dinámica es un muelle:
+
+8
+00:00:14,500 --> 00:00:16,147
+se estira y se traga la energía.
+
+9
+00:00:16,167 --> 00:00:18,388
+Si caes diez metros con cuarenta
+de cuerda,
+
+10
+00:00:18,408 --> 00:00:20,550
+el factor es bajo y el frenazo
+es suave.
+
+11
+00:00:20,908 --> 00:00:22,930
+Pero imagina que sales de la
+reunión,
+
+12
+00:00:22,950 --> 00:00:25,680
+subes un metro sin poner ningún
+seguro, y te caes.
+
+13
+00:00:25,700 --> 00:00:28,922
+Bajas dos metros con solo un
+metro de cuerda para frenarte.
+
+14
+00:00:28,942 --> 00:00:30,375
+Factor dos: el peor caso.
+
+15
+00:00:30,750 --> 00:00:33,063
+Ahí el tirón llega de golpe a
+todo: al anclaje,
+
+16
+00:00:33,083 --> 00:00:34,783
+al que te asegura y a tu
+espalda.
+
+17
+00:00:35,100 --> 00:00:36,663
+Por eso, al salir de la reunión,
+
+18
+00:00:36,683 --> 00:00:38,538
+el primer seguro se pone cuanto
+antes.
+
+19
+00:00:38,558 --> 00:00:40,900
+Y por eso nunca se escala con
+cuerda estática.
+
+20
+00:00:41,300 --> 00:00:43,558
+¿Cuál ha sido tu peor vuelo
+escalando? Cuéntanoslo.
+
+21
+00:00:43,956 --> 00:00:45,120
+¿NO LO SABÍAS?
+
+22
+00:00:45,140 --> 00:00:46,425
+El mundo tiene más historias.
