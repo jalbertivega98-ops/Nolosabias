@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,1,0,0,0,100,100,0,0,1,4,1,2,70,70,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.90,Default,,0,0,0,,¿Sabías que Jason\Ny Lucía, de GTA 6,
+Dialogue: 0,0:00:01.90,0:00:03.91,Default,,0,0,0,,podrían estar\Ninspirados en una pareja
+Dialogue: 0,0:00:03.91,0:00:06.13,Default,,0,0,0,,que existió de verdad\Nhace casi cien años?
+Dialogue: 0,0:00:06.44,0:00:07.99,Default,,0,0,0,,Enero de 1930.
+Dialogue: 0,0:00:08.20,0:00:09.35,Default,,0,0,0,,Dallas, Texas.
+Dialogue: 0,0:00:09.66,0:00:11.49,Default,,0,0,0,,Bonnie Parker tiene\Ndiecinueve años.
+Dialogue: 0,0:00:11.68,0:00:12.79,Default,,0,0,0,,Clyde Barrow, veinte.
+Dialogue: 0,0:00:13.10,0:00:14.77,Default,,0,0,0,,Se conocen en\Ncasa de una amiga…
+Dialogue: 0,0:00:14.77,0:00:16.85,Default,,0,0,0,,y semanas después él\Nacaba en la cárcel.
+Dialogue: 0,0:00:17.12,0:00:17.89,Default,,0,0,0,,¿Y ella qué hace?
+Dialogue: 0,0:00:18.16,0:00:19.87,Default,,0,0,0,,Le cuela una pistola\Npara que se fugue.
+Dialogue: 0,0:00:20.17,0:00:22.01,Default,,0,0,0,,Lo vuelven a\Natrapar, pero en 1932
+Dialogue: 0,0:00:22.01,0:00:24.28,Default,,0,0,0,,sale libre… y desde\Nentonces huyen juntos.
+Dialogue: 0,0:00:24.42,0:00:26.60,Default,,0,0,0,,Atracan tiendas,\Ngasolineras y bancos,
+Dialogue: 0,0:00:26.60,0:00:28.56,Default,,0,0,0,,roban coches y\Ncruzan de un estado
+Dialogue: 0,0:00:28.56,0:00:30.80,Default,,0,0,0,,a otro para dar\Nesquinazo a la policía.
+Dialogue: 0,0:00:31.08,0:00:32.40,Default,,0,0,0,,¿Y cómo se hicieron famosos?
+Dialogue: 0,0:00:32.64,0:00:34.67,Default,,0,0,0,,En 1933, la policía\Nencontró en uno
+Dialogue: 0,0:00:34.67,0:00:37.06,Default,,0,0,0,,de sus escondites un\Ncarrete sin revelar.
+Dialogue: 0,0:00:37.34,0:00:39.29,Default,,0,0,0,,Bonnie posando con un\Npuro y una pistola.
+Dialogue: 0,0:00:39.59,0:00:41.31,Default,,0,0,0,,Los periódicos\Npublicaron las fotos…
+Dialogue: 0,0:00:41.31,0:00:42.94,Default,,0,0,0,,y se convirtieron\Nen celebridades,
+Dialogue: 0,0:00:42.94,0:00:45.19,Default,,0,0,0,,aunque su banda había\Nmatado a varios policías.
+Dialogue: 0,0:00:45.46,0:00:45.97,Default,,0,0,0,,¿Te suena?
+Dialogue: 0,0:00:46.24,0:00:48.08,Default,,0,0,0,,Una pareja,\Ndelincuencia, confianza
+Dialogue: 0,0:00:48.08,0:00:50.29,Default,,0,0,0,,ciega y la necesidad\Nde sobrevivir juntos.
+Dialogue: 0,0:00:50.56,0:00:51.89,Default,,0,0,0,,Así son Jason y Lucía.
+Dialogue: 0,0:00:52.18,0:00:53.18,Default,,0,0,0,,Pero aquí viene el giro.
+Dialogue: 0,0:00:53.44,0:00:55.05,Default,,0,0,0,,El 23 de mayo de 1934,\Nen una carretera de
+Dialogue: 0,0:00:55.05,0:00:57.00,Default,,0,0,0,,Luisiana, seis agentes les\Ntendieron una emboscada.
+Dialogue: 0,0:00:57.19,0:00:59.00,Default,,0,0,0,,Más de cien disparos.
+Dialogue: 0,0:00:59.23,0:01:00.51,Default,,0,0,0,,Murieron juntos,\Ndentro de su coche.
+Dialogue: 0,0:01:00.78,0:01:02.53,Default,,0,0,0,,Ella tenía veintitrés años.
+Dialogue: 0,0:01:02.82,0:01:04.37,Default,,0,0,0,,Él, veinticinco.
+Dialogue: 0,0:01:04.55,0:01:05.64,Default,,0,0,0,,Y lo más inquietante: Bonnie
+Dialogue: 0,0:01:05.64,0:01:06.77,Default,,0,0,0,,lo había escrito\Nen un poema.
+Dialogue: 0,0:01:07.05,0:01:08.69,Default,,0,0,0,,«Algún día caerán juntos».
+Dialogue: 0,0:01:08.99,0:01:11.68,Default,,0,0,0,,Rockstar ha contado\Nque partió de películas
+Dialogue: 0,0:01:11.68,0:01:14.69,Default,,0,0,0,,de parejas a la fuga,\Ncomo la de Bonnie y Clyde.
+Dialogue: 0,0:01:14.91,0:01:17.19,Default,,0,0,0,,Pero nunca ha dicho que\NJason y Lucía sean ellos.
+Dialogue: 0,0:01:17.47,0:01:19.23,Default,,0,0,0,,¿Y si Rockstar nos\Nhubiera dado una pista
+Dialogue: 0,0:01:19.23,0:01:21.51,Default,,0,0,0,,sobre el destino de Jason\Ny Lucía desde el principio?
+Dialogue: 0,0:01:21.80,0:01:23.31,Default,,0,0,0,,¿Casualidad o inspiración?
