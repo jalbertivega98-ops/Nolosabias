@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,60,60,250,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.16,Default,,0,0,0,,ELLAS YA PONEN MÁS LOS
+Dialogue: 0,0:00:01.16,0:00:02.26,Default,,0,0,0,,CUERNOS QUE ELLOS.
+Dialogue: 0,0:00:02.26,0:00:03.18,Default,,0,0,0,,O ESO DICE LA ENCUESTA
+Dialogue: 0,0:00:03.18,0:00:04.12,Default,,0,0,0,,MÁS SERIA DE ESTADOS
+Dialogue: 0,0:00:04.12,0:00:05.06,Default,,0,0,0,,UNIDOS.
+Dialogue: 0,0:00:05.06,0:00:05.88,Default,,0,0,0,,GENTE CASADA,
+Dialogue: 0,0:00:05.88,0:00:07.86,Default,,0,0,0,,DE 25 A 54 AÑOS.
+Dialogue: 0,0:00:07.86,0:00:09.84,Default,,0,0,0,,EL 14 % DE ELLAS RECONOCE
+Dialogue: 0,0:00:09.84,0:00:10.92,Default,,0,0,0,,HABER SIDO INFIEL.
+Dialogue: 0,0:00:10.92,0:00:11.62,Default,,0,0,0,,DE ELLOS,
+Dialogue: 0,0:00:11.62,0:00:12.46,Default,,0,0,0,,EL 11.
+Dialogue: 0,0:00:12.46,0:00:13.06,Default,,0,0,0,,OJO,
+Dialogue: 0,0:00:13.06,0:00:13.82,Default,,0,0,0,,LA DIFERENCIA ES TAN
+Dialogue: 0,0:00:13.82,0:00:15.06,Default,,0,0,0,,PEQUEÑA QUE ESTADÍSTICAMENTE
+Dialogue: 0,0:00:15.06,0:00:16.32,Default,,0,0,0,,ES UN EMPATE.
+Dialogue: 0,0:00:16.32,0:00:17.26,Default,,0,0,0,,LO SORPRENDENTE ES OTRA
+Dialogue: 0,0:00:17.26,0:00:17.98,Default,,0,0,0,,COSA.
+Dialogue: 0,0:00:17.98,0:00:18.80,Default,,0,0,0,,EN LOS 90,
+Dialogue: 0,0:00:18.80,0:00:19.82,Default,,0,0,0,,UNO DE CADA CINCO HOMBRES
+Dialogue: 0,0:00:19.82,0:00:20.88,Default,,0,0,0,,LO CONFESABA.
+Dialogue: 0,0:00:20.88,0:00:22.16,Default,,0,0,0,,ELLOS HAN BAJADO.
+Dialogue: 0,0:00:22.16,0:00:22.72,Default,,0,0,0,,ELLAS
+Dialogue: 0,0:00:22.72,0:00:23.32,Default,,0,0,0,,NO.
+Dialogue: 0,0:00:23.32,0:00:24.36,Default,,0,0,0,,¿Y QUIÉN ROMPE?
+Dialogue: 0,0:00:24.36,0:00:25.24,Default,,0,0,0,,EN EL MATRIMONIO,
+Dialogue: 0,0:00:25.24,0:00:25.82,Default,,0,0,0,,ELLAS.
+Dialogue: 0,0:00:25.82,0:00:26.94,Default,,0,0,0,,PIDEN CASI 7 DE CADA
+Dialogue: 0,0:00:26.94,0:00:27.58,Default,,0,0,0,,10 DIVORCIOS.
+Dialogue: 0,0:00:27.58,0:00:29.22,Default,,0,0,0,,PERO EN PAREJAS SIN PAPELES,
+Dialogue: 0,0:00:29.22,0:00:30.68,Default,,0,0,0,,ROMPEN LOS DOS POR IGUAL.
+Dialogue: 0,0:00:30.68,0:00:31.84,Default,,0,0,0,,¿Y POR QUÉ SE ACABA?
+Dialogue: 0,0:00:31.84,0:00:32.84,Default,,0,0,0,,LOS DIVORCIADOS NO DICEN
+Dialogue: 0,0:00:32.84,0:00:33.92,Default,,0,0,0,,PRIMERO LOS CUERNOS.
+Dialogue: 0,0:00:33.92,0:00:35.54,Default,,0,0,0,,DICEN FALTA DE COMPROMISO.
+Dialogue: 0,0:00:35.54,0:00:36.66,Default,,0,0,0,,3 DE CADA 4.
+Dialogue: 0,0:00:36.66,0:00:37.50,Default,,0,0,0,,PERO LA GOTA QUE COLMA
+Dialogue: 0,0:00:37.50,0:00:38.08,Default,,0,0,0,,EL VASO,
+Dialogue: 0,0:00:38.08,0:00:39.10,Default,,0,0,0,,LA MÁS REPETIDA,
+Dialogue: 0,0:00:39.10,0:00:40.30,Default,,0,0,0,,SÍ ES LA INFIDELIDAD.
+Dialogue: 0,0:00:40.30,0:00:41.12,Default,,0,0,0,,ENTONCES,
+Dialogue: 0,0:00:41.12,0:00:41.80,Default,,0,0,0,,¿QUIÉN ES MÁS INFIEL
+Dialogue: 0,0:00:41.80,0:00:42.28,Default,,0,0,0,,HOY?
+Dialogue: 0,0:00:42.28,0:00:43.62,Default,,0,0,0,,¿ELLOS O ELLAS?
+Dialogue: 0,0:00:43.62,0:00:44.88,Default,,0,0,0,,TE LEO EN COMENTARIOS.
