@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Montserrat,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,2,80,80,760,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:01.01,S,,0,0,0,,LA HORA CON MÁS
+Dialogue: 0,0:00:01.01,0:00:02.01,S,,0,0,0,,INFARTOS DE TODO EL
+Dialogue: 0,0:00:02.01,0:00:02.85,S,,0,0,0,,AÑO NO ES UN
+Dialogue: 0,0:00:02.85,0:00:04.03,S,,0,0,0,,LUNES POR LA MAÑANA.
+Dialogue: 0,0:00:04.03,0:00:05.25,S,,0,0,0,,ES ESTA NOCHE
+Dialogue: 0,0:00:05.25,0:00:06.93,S,,0,0,0,,NOCHEBUENA, A LAS DIEZ.
+Dialogue: 0,0:00:06.93,0:00:07.59,S,,0,0,0,,EN SUECIA
+Dialogue: 0,0:00:07.59,0:00:09.27,S,,0,0,0,,REVISARON MÁS DE 280.000
+Dialogue: 0,0:00:09.27,0:00:11.33,S,,0,0,0,,INFARTOS DURANTE 16 AÑOS.
+Dialogue: 0,0:00:11.33,0:00:12.27,S,,0,0,0,,¿EL RESULTADO?
+Dialogue: 0,0:00:12.35,0:00:13.11,S,,0,0,0,,EN NOCHEBUENA
+Dialogue: 0,0:00:13.11,0:00:13.81,S,,0,0,0,,EL RIESGO SUBÍA UN
+Dialogue: 0,0:00:13.81,0:00:15.65,S,,0,0,0,,37 %, CON EL PICO
+Dialogue: 0,0:00:15.65,0:00:16.39,S,,0,0,0,,HACIA LAS DIEZ DE
+Dialogue: 0,0:00:16.39,0:00:17.13,S,,0,0,0,,LA NOCHE.
+Dialogue: 0,0:00:17.13,0:00:17.83,S,,0,0,0,,¿POR QUÉ?
+Dialogue: 0,0:00:17.83,0:00:19.19,S,,0,0,0,,PRIMERO, LA CENA.
+Dialogue: 0,0:00:19.19,0:00:20.19,S,,0,0,0,,DESPUÉS DE UNA COMILONA
+Dialogue: 0,0:00:20.19,0:00:20.87,S,,0,0,0,,TU CORAZÓN TIENE QUE
+Dialogue: 0,0:00:20.87,0:00:21.93,S,,0,0,0,,BOMBEAR MÁS SANGRE PARA
+Dialogue: 0,0:00:21.93,0:00:23.19,S,,0,0,0,,DIGERIR. LUEGO
+Dialogue: 0,0:00:23.19,0:00:23.71,S,,0,0,0,,LA SAL Y EL
+Dialogue: 0,0:00:23.71,0:00:24.55,S,,0,0,0,,ALCOHOL, QUE TE SUBEN
+Dialogue: 0,0:00:24.55,0:00:25.31,S,,0,0,0,,LA TENSIÓN.
+Dialogue: 0,0:00:25.31,0:00:26.49,S,,0,0,0,,Y LAS EMOCIONES
+Dialogue: 0,0:00:26.49,0:00:27.27,S,,0,0,0,,LOS NERVIOS
+Dialogue: 0,0:00:27.27,0:00:28.05,S,,0,0,0,,EL ESTRÉS
+Dialogue: 0,0:00:28.05,0:00:28.77,S,,0,0,0,,ESA DISCUSIÓN EN LA
+Dialogue: 0,0:00:28.77,0:00:30.33,S,,0,0,0,,MESA, DISPARAN LA ADRENALINA
+Dialogue: 0,0:00:30.33,0:00:31.97,S,,0,0,0,,Y APRIETAN TUS ARTERIAS.
+Dialogue: 0,0:00:31.97,0:00:32.65,S,,0,0,0,,LOS QUE MÁS RIESGO
+Dialogue: 0,0:00:32.65,0:00:34.59,S,,0,0,0,,TIENEN, MAYORES DE 75
+Dialogue: 0,0:00:34.59,0:00:35.17,S,,0,0,0,,Y QUIEN YA TIENE
+Dialogue: 0,0:00:35.17,0:00:36.23,S,,0,0,0,,DIABETES O PROBLEMAS DE
+Dialogue: 0,0:00:36.23,0:00:37.53,S,,0,0,0,,CORAZÓN. ASÍ QUE
+Dialogue: 0,0:00:37.53,0:00:38.07,S,,0,0,0,,SI ALGUIEN EN LA
+Dialogue: 0,0:00:38.07,0:00:38.95,S,,0,0,0,,MESA NOTA PRESIÓN EN
+Dialogue: 0,0:00:38.95,0:00:39.57,S,,0,0,0,,EL PECHO
+Dialogue: 0,0:00:39.57,0:00:40.21,S,,0,0,0,,UN DOLOR QUE BAJA
+Dialogue: 0,0:00:40.21,0:00:40.81,S,,0,0,0,,AL BRAZO O A
+Dialogue: 0,0:00:40.81,0:00:41.61,S,,0,0,0,,LA MANDÍBULA
+Dialogue: 0,0:00:41.61,0:00:42.39,S,,0,0,0,,SUDOR FRÍO O LE
+Dialogue: 0,0:00:42.39,0:00:43.31,S,,0,0,0,,FALTA EL AIRE
+Dialogue: 0,0:00:43.31,0:00:44.71,S,,0,0,0,,LLAMA AL 112
+Dialogue: 0,0:00:44.75,0:00:45.97,S,,0,0,0,,YA, NO ESPERES A
+Dialogue: 0,0:00:45.97,0:00:46.87,S,,0,0,0,,QUE ACABE LA CENA.
+Dialogue: 0,0:00:46.87,0:00:47.77,S,,0,0,0,,COMPARTE ESTO CON QUIEN
+Dialogue: 0,0:00:47.77,0:00:49.19,S,,0,0,0,,CENE CONTIGO ESTA NOCHE.
