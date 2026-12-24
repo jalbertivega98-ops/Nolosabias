@@ -1,0 +1,66 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Montserrat,52,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,2,80,80,760,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:01.09,S,,0,0,0,,CRUJIRTE LOS NUDILLOS
+Dialogue: 0,0:00:01.09,0:00:01.85,S,,0,0,0,,NO TE VA A
+Dialogue: 0,0:00:01.85,0:00:02.59,S,,0,0,0,,DAR ARTROSIS,
+Dialogue: 0,0:00:02.59,0:00:03.31,S,,0,0,0,,Y UN MÉDICO LO
+Dialogue: 0,0:00:03.31,0:00:04.25,S,,0,0,0,,COMPROBÓ EN SUS PROPIAS
+Dialogue: 0,0:00:04.25,0:00:05.23,S,,0,0,0,,MANOS DURANTE SESENTA
+Dialogue: 0,0:00:05.23,0:00:06.21,S,,0,0,0,,AÑOS.
+Dialogue: 0,0:00:06.21,0:00:06.89,S,,0,0,0,,PRIMERO,
+Dialogue: 0,0:00:06.89,0:00:07.95,S,,0,0,0,,¿QUÉ ES ESE RUIDO?
+Dialogue: 0,0:00:07.95,0:00:08.93,S,,0,0,0,,TUS ARTICULACIONES TIENEN
+Dialogue: 0,0:00:08.93,0:00:10.15,S,,0,0,0,,UN LÍQUIDO DENTRO.
+Dialogue: 0,0:00:10.15,0:00:10.85,S,,0,0,0,,AL ESTIRAR,
+Dialogue: 0,0:00:10.85,0:00:11.61,S,,0,0,0,,LA PRESIÓN BAJA DE
+Dialogue: 0,0:00:11.61,0:00:12.39,S,,0,0,0,,GOLPE Y SE FORMA
+Dialogue: 0,0:00:12.39,0:00:13.69,S,,0,0,0,,UNA BURBUJA DE GAS.
+Dialogue: 0,0:00:13.69,0:00:14.53,S,,0,0,0,,EN 2015,
+Dialogue: 0,0:00:14.53,0:00:15.23,S,,0,0,0,,EN CANADÁ,
+Dialogue: 0,0:00:15.23,0:00:16.59,S,,0,0,0,,LO GRABARON CON RESONANCIA.
+Dialogue: 0,0:00:16.59,0:00:17.71,S,,0,0,0,,EL CHASQUIDO ES ESA
+Dialogue: 0,0:00:17.71,0:00:19.15,S,,0,0,0,,BURBUJA APARECIENDO.
+Dialogue: 0,0:00:19.15,0:00:19.85,S,,0,0,0,,POR ESO NO PUEDES
+Dialogue: 0,0:00:19.85,0:00:20.95,S,,0,0,0,,REPETIRLO ENSEGUIDA.
+Dialogue: 0,0:00:20.95,0:00:21.53,S,,0,0,0,,HAY QUE ESPERAR UNOS
+Dialogue: 0,0:00:21.53,0:00:22.51,S,,0,0,0,,VEINTE MINUTOS A QUE
+Dialogue: 0,0:00:22.51,0:00:23.21,S,,0,0,0,,EL GAS SE VUELVA
+Dialogue: 0,0:00:23.21,0:00:24.01,S,,0,0,0,,A DISOLVER.
+Dialogue: 0,0:00:24.01,0:00:24.93,S,,0,0,0,,¿Y LA ARTROSIS?
+Dialogue: 0,0:00:24.93,0:00:26.09,S,,0,0,0,,EL DOCTOR DONALD UNGER
+Dialogue: 0,0:00:26.09,0:00:26.93,S,,0,0,0,,SE CRUJIÓ LOS NUDILLOS
+Dialogue: 0,0:00:26.93,0:00:27.73,S,,0,0,0,,DE LA MANO IZQUIERDA
+Dialogue: 0,0:00:27.73,0:00:28.61,S,,0,0,0,,AL MENOS DOS VECES
+Dialogue: 0,0:00:28.61,0:00:29.67,S,,0,0,0,,AL DÍA DURANTE SESENTA
+Dialogue: 0,0:00:29.67,0:00:30.57,S,,0,0,0,,AÑOS.
+Dialogue: 0,0:00:30.57,0:00:31.45,S,,0,0,0,,LOS DE LA DERECHA,
+Dialogue: 0,0:00:31.45,0:00:32.27,S,,0,0,0,,NUNCA.
+Dialogue: 0,0:00:32.27,0:00:32.87,S,,0,0,0,,AL FINAL,
+Dialogue: 0,0:00:32.87,0:00:33.53,S,,0,0,0,,NINGUNA DE LAS DOS
+Dialogue: 0,0:00:33.53,0:00:34.83,S,,0,0,0,,MANOS TENÍA ARTROSIS.
+Dialogue: 0,0:00:34.83,0:00:35.61,S,,0,0,0,,LE DIERON UN PREMIO
+Dialogue: 0,0:00:35.61,0:00:36.49,S,,0,0,0,,IG NOBEL.
+Dialogue: 0,0:00:36.49,0:00:37.39,S,,0,0,0,,Y ESTUDIOS CON CIENTOS
+Dialogue: 0,0:00:37.39,0:00:38.77,S,,0,0,0,,DE PERSONAS TAMPOCO ENCUENTRAN
+Dialogue: 0,0:00:38.77,0:00:39.57,S,,0,0,0,,MÁS ARTROSIS EN LOS
+Dialogue: 0,0:00:39.57,0:00:40.47,S,,0,0,0,,QUE SE CRUJEN.
+Dialogue: 0,0:00:40.47,0:00:41.19,S,,0,0,0,,ESO SÍ,
+Dialogue: 0,0:00:41.19,0:00:42.15,S,,0,0,0,,SI CRUJE Y DUELE
+Dialogue: 0,0:00:42.15,0:00:42.99,S,,0,0,0,,O SE HINCHA,
+Dialogue: 0,0:00:42.99,0:00:43.35,S,,0,0,0,,QUE LO VEA UN
+Dialogue: 0,0:00:43.35,0:00:44.13,S,,0,0,0,,MÉDICO.
+Dialogue: 0,0:00:44.13,0:00:44.67,S,,0,0,0,,¿TÚ TE CRUJES LOS
+Dialogue: 0,0:00:44.67,0:00:45.45,S,,0,0,0,,NUDILLOS?
+Dialogue: 0,0:00:45.45,0:00:46.35,S,,0,0,0,,CUÉNTANOSLO.
+Dialogue: 0,0:00:46.35,0:00:47.29,S,,0,0,0,,¿NO LO SABÍAS?
+Dialogue: 0,0:00:47.29,0:00:48.31,S,,0,0,0,,EL MUNDO TIENE MÁS
+Dialogue: 0,0:00:48.31,0:00:49.19,S,,0,0,0,,HISTORIAS.
