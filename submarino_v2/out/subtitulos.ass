@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat,50,&H00FFFFFF,&H00FFFFFF,&H66000000,&H80000000,-1,0,0,0,100,100,0.5,0,1,2.2,1.5,2,90,90,640,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:01.81,Sub,,0,0,0,,{\fad(70,70)}A 300 metros bajo el mar,
+Dialogue: 0,0:00:01.83,0:00:05.23,Sub,,0,0,0,,{\fad(70,70)}cada metro cuadrado de este casco\Nsoporta 300 toneladas.
+Dialogue: 0,0:00:05.43,0:00:07.23,Sub,,0,0,0,,{\fad(70,70)}Estás a bordo\Nde un submarino nuclear.
+Dialogue: 0,0:00:07.33,0:00:09.08,Sub,,0,0,0,,{\fad(70,70)}¿Cómo bajamos\Nsin caer hasta el fondo…
+Dialogue: 0,0:00:09.10,0:00:10.47,Sub,,0,0,0,,{\fad(70,70)}y cómo volvemos a subir?
+Dialogue: 0,0:00:10.60,0:00:11.75,Sub,,0,0,0,,{\fad(70,70)}Abro respiraderos.
+Dialogue: 0,0:00:11.77,0:00:13.58,Sub,,0,0,0,,{\fad(70,70)}El aire escapa por arriba\Ny, por abajo,
+Dialogue: 0,0:00:13.60,0:00:16.71,Sub,,0,0,0,,{\fad(70,70)}entran unas 600 toneladas de agua\Nen los tanques de lastre.
+Dialogue: 0,0:00:16.73,0:00:19.15,Sub,,0,0,0,,{\fad(70,70)}Ahora pesamos lo mismo\Nque el agua que desplazamos.
+Dialogue: 0,0:00:19.17,0:00:20.78,Sub,,0,0,0,,{\fad(70,70)}Ni flotamos ni nos hundimos:
+Dialogue: 0,0:00:20.80,0:00:22.31,Sub,,0,0,0,,{\fad(70,70)}es el principio de Arquímedes.
+Dialogue: 0,0:00:22.33,0:00:24.11,Sub,,0,0,0,,{\fad(70,70)}Para bajar no tocamos los tanques:
+Dialogue: 0,0:00:24.13,0:00:25.61,Sub,,0,0,0,,{\fad(70,70)}inclinamos los timones\Nde profundidad
+Dialogue: 0,0:00:25.63,0:00:27.81,Sub,,0,0,0,,{\fad(70,70)}y nuestro propio avance\Nnos lleva hacia abajo.
+Dialogue: 0,0:00:27.83,0:00:30.73,Sub,,0,0,0,,{\fad(70,70)}Moviendo agua entre proa y popa,\Nnos mantenemos nivelados.
+Dialogue: 0,0:00:30.87,0:00:31.81,Sub,,0,0,0,,{\fad(70,70)}100 metros.
+Dialogue: 0,0:00:31.83,0:00:34.31,Sub,,0,0,0,,{\fad(70,70)}Lo que ves por fuera\Nes un casco ligero que se inunda.
+Dialogue: 0,0:00:34.33,0:00:36.95,Sub,,0,0,0,,{\fad(70,70)}Dentro va el casco resistente:\Nacero especial,
+Dialogue: 0,0:00:36.97,0:00:39.88,Sub,,0,0,0,,{\fad(70,70)}y aquí dentro respiramos a una atmósfera,\Ncomo en la superficie.
+Dialogue: 0,0:00:39.90,0:00:41.65,Sub,,0,0,0,,{\fad(70,70)}Sobre una escotilla\Nde 60 centímetros
+Dialogue: 0,0:00:41.67,0:00:43.80,Sub,,0,0,0,,{\fad(70,70)}empujarán 85 toneladas.
+Dialogue: 0,0:00:43.82,0:00:46.05,Sub,,0,0,0,,{\fad(70,70)}Y el casco se encoge:\Nperdemos flotabilidad,
+Dialogue: 0,0:00:46.07,0:00:47.93,Sub,,0,0,0,,{\fad(70,70)}así que expulsamos agua\Npara compensar.
+Dialogue: 0,0:00:48.00,0:00:48.67,Sub,,0,0,0,,{\fad(70,70)}¿El motor?
+Dialogue: 0,0:00:48.73,0:00:50.51,Sub,,0,0,0,,{\fad(70,70)}Un reactor calienta\Nagua a presión;
+Dialogue: 0,0:00:50.53,0:00:53.21,Sub,,0,0,0,,{\fad(70,70)}el vapor mueve las turbinas\Nque nos empujan en silencio.
+Dialogue: 0,0:00:53.23,0:00:55.01,Sub,,0,0,0,,{\fad(70,70)}Un submarino convencional,\Nen cambio,
+Dialogue: 0,0:00:55.03,0:00:55.97,Sub,,0,0,0,,{\fad(70,70)}navega con baterías
+Dialogue: 0,0:00:56.00,0:00:59.03,Sub,,0,0,0,,{\fad(70,70)}y tiene que asomar el esnórquel\Npara recargarlas con sus motores diésel.
+Dialogue: 0,0:00:59.13,0:00:59.80,Sub,,0,0,0,,{\fad(70,70)}¿Y el aire?
+Dialogue: 0,0:00:59.87,0:01:01.65,Sub,,0,0,0,,{\fad(70,70)}Lo fabricamos:\Ncon electricidad,
+Dialogue: 0,0:01:01.67,0:01:03.57,Sub,,0,0,0,,{\fad(70,70)}rompemos el agua\Nen hidrógeno y oxígeno.
+Dialogue: 0,0:01:03.60,0:01:06.85,Sub,,0,0,0,,{\fad(70,70)}Cada uno de nosotros exhala\Ncasi un kilo de CO₂ al día:
+Dialogue: 0,0:01:06.87,0:01:09.03,Sub,,0,0,0,,{\fad(70,70)}los depuradores lo atrapan\Ny lo bombeamos al mar.
+Dialogue: 0,0:01:09.07,0:01:11.53,Sub,,0,0,0,,{\fad(70,70)}Hasta el agua dulce\Nsale del océano, destilada.
+Dialogue: 0,0:01:11.67,0:01:12.83,Sub,,0,0,0,,{\fad(70,70)}300 metros.
+Dialogue: 0,0:01:12.93,0:01:13.97,Sub,,0,0,0,,{\fad(70,70)}Aquí no hay luz.
+Dialogue: 0,0:01:14.07,0:01:15.83,Sub,,0,0,0,,{\fad(70,70)}No miramos: escuchamos.
+Dialogue: 0,0:01:15.98,0:01:18.48,Sub,,0,0,0,,{\fad(70,70)}El sonido viaja\Na 1.500 metros por segundo,
+Dialogue: 0,0:01:18.50,0:01:20.25,Sub,,0,0,0,,{\fad(70,70)}cuatro veces más rápido\Nque en el aire.
+Dialogue: 0,0:01:20.27,0:01:22.38,Sub,,0,0,0,,{\fad(70,70)}Casi nunca emitimos un ping:\Nnos delataría.
+Dialogue: 0,0:01:22.40,0:01:25.01,Sub,,0,0,0,,{\fad(70,70)}Para volver, soplamos aire\Na alta presión en los tanques.
+Dialogue: 0,0:01:25.03,0:01:26.70,Sub,,0,0,0,,{\fad(70,70)}El agua sale…\Ny subimos.
+Dialogue: 0,0:01:26.78,0:01:28.55,Sub,,0,0,0,,{\fad(70,70)}¿Cuánto podríamos\Nquedarnos aquí abajo?
+Dialogue: 0,0:01:28.57,0:01:29.95,Sub,,0,0,0,,{\fad(70,70)}El reactor aguanta años.
+Dialogue: 0,0:01:29.97,0:01:31.86,Sub,,0,0,0,,{\fad(70,70)}Lo que nos obliga a volver…\Nes la comida.
+Dialogue: 0,0:01:32.69,0:01:33.65,Sub,,0,0,0,,{\fad(70,70)}¿NO LO SABÍAS?
+Dialogue: 0,0:01:33.67,0:01:35.50,Sub,,0,0,0,,{\fad(70,70)}El mundo tiene más historias.
